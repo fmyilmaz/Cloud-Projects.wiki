@@ -1,7 +1,8 @@
 [Home](Home)
 
 [AWS](AWS)
-   - [Installation](Installation)
+   - [Terraform](Terraform)
+      - [S3](S3)
    - [Configuration](Configuration)
 
 [Azure](Azure)
