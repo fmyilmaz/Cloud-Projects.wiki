@@ -3,7 +3,7 @@
 [AWS](AWS)
    - [Terraform](Terraform)
       - [S3](S3)
-   - [EC2](EC2)
+      - [EC2](EC2)
 
 [Azure](Azure)
    - [Project1](Project1)
