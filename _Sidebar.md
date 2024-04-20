@@ -2,7 +2,7 @@
 
 [AWS](AWS)
    - [Terraform](Terraform)
-      - [S3](S3)
+      - [Create S3 Bucket](S3)
       - [EC2](EC2)
 
 [Azure](Azure)
