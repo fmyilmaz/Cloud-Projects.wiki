@@ -3,5 +3,5 @@
    - [Installation](Installation)
    - [Configuration](Configuration)
 [Azure](Azure)
-   - [Installation](Installation)
-   - [Configuration](Configuration)
+   - [Project1](Project1)
+   - [Project2](Project2)
